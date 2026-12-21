@@ -28,7 +28,7 @@ Each thread has an unique identifier which is used to determine its position wit
 
 The following formula will be used to compute the global thread ID
 
-```
+```c
 int globalThreadId = blockIdx.x * blockDim.x + threadIdx.x;
 ```
 
